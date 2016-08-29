@@ -1,2 +1,2 @@
-[[Home]]
-[[Usage]]
+- [[Home]]
+- [[Usage]]
