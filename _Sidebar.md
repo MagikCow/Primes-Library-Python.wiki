@@ -1,2 +1,7 @@
-- [[Home]]
-- [[Usage]]
+### [[Home]]
+
+### [[Usage]]
+**Functions**
+- [[is_prime]]
+- [[next_prime]]
+- [[previous_prime]]
