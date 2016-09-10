@@ -7,3 +7,4 @@
 - [[previous_prime]]
 - [[primes_between]]
 - [[number_between]]
+- [[gcd]]
